@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Keep awake",
+    "description": "Blocks sleep while Sessions run, keeps the Mac awake on a timer (including a closed lid), shows the countdown, and can stop or lock the screen.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "@liuaaaddxiaoer/dsh-keep-awake",
+  "version": "0.1.0",
+  "private": true,
+  "repository": { "type": "git", "url": "git+https://github.com/liuaaaddxiaoer/dsh-keep-awake.git" },
+  "description": "Keep this Mac awake while Sessions run, on a timer, or until you stop it.",
+  "type": "module",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "locale/*.json", "docs", "icon.svg", "README.md"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "防休眠",
+    "description": "会话运行期间自动阻止休眠，也可定时保活（含合盖）、显示倒计时、取消保活或锁屏。",
+    "detail": "docs/DETAIL.md"
+  }
+}
